@@ -1,0 +1,74 @@
+:root {
+  --font-serif: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-story: 'Merriweather', 'Georgia', serif;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --leather-dark: #1b120c;
+  --leather-mid: #2e1c12;
+  --leather-light: #422a1b;
+  --leather-border: #5a3a25;
+  
+  --parchment-bg: #f9f3e3;
+  --parchment-deep: #eedfbe;
+  --parchment-shadow: #cbb489;
+  --ink-primary: #231912;
+  --ink-muted: #5e4835;
+  
+  --gold-glow: #e6b800;
+  --gold-bright: #ffd700;
+  --gold-dark: #967000;
+  --crimson-seal: #8b0000;
+  --crimson-bright: #b22222;
+  
+  --brass-light: #dfb25b;
+  --brass-dark: #7a5416;
+  
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--ink-primary);
+  background-color: var(--leather-dark);
+  
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #140d08;
+  background-image: 
+    radial-gradient(circle at 50% 20%, rgba(55, 35, 20, 0.6) 0%, rgba(15, 9, 5, 0.95) 100%),
+    repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.05) 0px, rgba(0, 0, 0, 0.05) 2px, transparent 2px, transparent 4px);
+  background-attachment: fixed;
+}
+
+/* Skeuomorphic Wood/Brass Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e130a;
+  border-left: 1px solid #331f11;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #b8860b 0%, #684803 100%);
+  border-radius: 4px;
+  border: 1px solid #d4af37;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #d4af37 0%, #855d04 100%);
+}
+
